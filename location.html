@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Location</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+    nav { background: #333; padding: 10px; text-align: center; }
+    nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+    nav a:hover { text-decoration: underline; }
+    h1 { text-align: center; margin: 20px; }
+    .map { display: flex; justify-content: center; margin: 20px; }
+    iframe { width: 80%; height: 400px; border: 0; border-radius: 8px; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="menu.html">Menu</a>
+    <a href="reservation.html">Reservation</a>
+    <a href="location.html">Location</a>
+  </nav>
+
+  <h1>📍 Find Us Here</h1>
+  <div class="map">
+    <!-- Replace with your restaurant's actual Google Maps embed link -->
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d241317.11609930682!2d72.74109975835236!3d19.08219783954871!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c63096f7e9e1%3A0x6d58b8d6f6bbf5a!2sMumbai%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1695819852737!5m2!1sen!2sin" 
+      allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+</body>
+</html>

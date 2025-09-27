@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>sample</title>
+</head>
+</body>
+     <h1>HTML</h1>
+     <h2>Lorem</h2>
+     <p style="color:aqua;background-color:black;">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eligendi voluptatibus voluptas sequi. Quos est similique aliquid ab labore laborum ipsa soluta facere? Vel alias sint velit voluptates aliquam ullam quo.</p>
+</body>
+</html>
